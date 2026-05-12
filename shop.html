@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Shop | Mountain Top Educational Publishers</title>
+    <meta
+      name="description"
+      content="Shop Mountain Top Educational Publishers books, readers, teacher guides, and digital learning bundles."
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="page-shop">
+    <div class="grain" aria-hidden="true"></div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Mountain Top Educational Publishers home">
+        <img src="mtplogo.png" alt="">
+        <span>Mountain Top Educational Publishers</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="catalogue.html">Catalogue</a>
+        <a href="shop.html" aria-current="page">Shop</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="cart-toggle" type="button" data-cart-open aria-label="Open shopping cart">
+          Cart
+          <span data-cart-count>0</span>
+        </button>
+        <a class="header-cta" href="contact.html">Enquire</a>
+      </div>
+    </header>
+
+    <main class="shop-floor" aria-labelledby="shop-title">
+      <section class="storefront-banner">
+        <div>
+          <p class="eyebrow">MTP Bookmarket</p>
+          <h1 id="shop-title">Aisles of classroom-ready books.</h1>
+          <p>
+            Pick titles like a supermarket run: course books, readers, guides, and digital bundles
+            arranged by learning need.
+          </p>
+        </div>
+        <div class="market-sign" aria-hidden="true">
+          <span>Open</span>
+          <strong>Bookmarket</strong>
+        </div>
+      </section>
+
+      <section class="virtual-market" aria-labelledby="virtual-market-title">
+        <div class="virtual-market-copy">
+          <p class="eyebrow">Virtual supermarket</p>
+          <h2 id="virtual-market-title">Walk the book aisle.</h2>
+          <p>
+            Move through the 3D shelves, pick a department, and add the highlighted book display to
+            your cart.
+          </p>
+        </div>
+        <div class="virtual-market-stage is-loading" data-virtual-market>
+          <div class="virtual-market-status" data-virtual-status>Loading 3D bookmarket...</div>
+        </div>
+        <div class="virtual-market-controls" aria-label="Virtual supermarket controls">
+          <button type="button" data-virtual-prev>Prev aisle</button>
+          <div class="virtual-market-product">
+            <span data-virtual-category>Aisle</span>
+            <strong data-virtual-title>Select a display</strong>
+          </div>
+          <button type="button" data-virtual-next>Next aisle</button>
+          <button type="button" data-virtual-add>Add display</button>
+        </div>
+      </section>
+
+      <div class="shop-toolbar supermarket-toolbar" aria-label="Filter products">
+        <button class="is-active" type="button" data-filter="all">All aisles</button>
+        <button type="button" data-filter="Course book">Course books</button>
+        <button type="button" data-filter="Readers">Readers</button>
+        <button type="button" data-filter="Teacher support">Teacher support</button>
+        <button type="button" data-filter="Digital">Digital</button>
+      </div>
+
+      <section class="market-grid" data-product-grid>
+        <aside class="market-directory" aria-label="Shop departments">
+          <strong>Departments</strong>
+          <a href="#aisle-course">Course books</a>
+          <a href="#aisle-readers">Readers</a>
+          <a href="#aisle-support">Teacher support</a>
+          <a href="#aisle-digital">Digital</a>
+        </aside>
+
+        <div class="aisle-stack">
+          <section class="market-aisle" id="aisle-course" aria-labelledby="course-title">
+            <div class="aisle-sign">
+              <span>Aisle 01</span>
+              <h2 id="course-title">Course books</h2>
+            </div>
+            <div class="shelf-row">
+              <article
+                class="shelf-product"
+                data-product
+                data-id="english-literacy-activities"
+                data-title="English Literacy Activities"
+                data-category="Course book"
+                data-format="Print"
+                data-price="650"
+              >
+                <div class="book-spine spine-red">
+                  <span>English</span>
+                  <strong>Literacy Activities</strong>
+                </div>
+                <h3>English Literacy Activities</h3>
+                <p>Foundational reading, vocabulary, and classroom communication.</p>
+                <div class="shelf-buy">
+                  <strong>KSh 650</strong>
+                  <button type="button" data-add-to-cart>Add</button>
+                </div>
+              </article>
+
+              <article
+                class="shelf-product"
+                data-product
+                data-id="environmental-activities"
+                data-title="Environmental Activities"
+                data-category="Course book"
+                data-format="Print"
+                data-price="580"
+              >
+                <div class="book-spine spine-green">
+                  <span>Explore</span>
+                  <strong>Environmental Activities</strong>
+                </div>
+                <h3>Environmental Activities</h3>
+                <p>Observation, discovery, and care for the learner's surroundings.</p>
+                <div class="shelf-buy">
+                  <strong>KSh 580</strong>
+                  <button type="button" data-add-to-cart>Add</button>
+                </div>
+              </article>
+
+              <article
+                class="shelf-product"
+                data-product
+                data-id="kiswahili-mazoezi"
+                data-title="Kiswahili Mazoezi"
+                data-category="Course book"
+                data-format="Print"
+                data-price="620"
+              >
+                <div class="book-spine spine-gold">
+                  <span>Kiswahili</span>
+                  <strong>Mazoezi</strong>
+                </div>
+                <h3>Kiswahili Mazoezi</h3>
+                <p>Language practice for fluency, comprehension, and expression.</p>
+                <div class="shelf-buy">
+                  <strong>KSh 620</strong>
+                  <button type="button" data-add-to-cart>Add</button>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <section class="market-aisle" id="aisle-readers" aria-labelledby="readers-title">
+            <div class="aisle-sign">
+              <span>Aisle 02</span>
+              <h2 id="readers-title">Readers</h2>
+            </div>
+            <div class="shelf-row">
+              <article
+                class="shelf-product"
+                data-product
+                data-id="story-readers-pack"
+                data-title="Story Readers Pack"
+                data-category="Readers"
+                data-format="Print"
+                data-price="1450"
+              >
+                <div class="book-spine spine-ink">
+                  <span>Readers</span>
+                  <strong>Story Pack</strong>
+                </div>
+                <h3>Story Readers Pack</h3>
+                <p>A curated set for reading confidence and independent practice.</p>
+                <div class="shelf-buy">
+                  <strong>KSh 1,450</strong>
+                  <button type="button" data-add-to-cart>Add</button>
+                </div>
+              </article>
+
+              <article
+                class="shelf-product"
+                data-product
+                data-id="early-reader-set"
+                data-title="Early Reader Set"
+                data-category="Readers"
+                data-format="Print"
+                data-price="980"
+              >
+                <div class="book-spine spine-blue">
+                  <span>Starter</span>
+                  <strong>Early Reader Set</strong>
+                </div>
+                <h3>Early Reader Set</h3>
+                <p>Short, friendly stories for building confidence at home and school.</p>
+                <div class="shelf-buy">
+                  <strong>KSh 980</strong>
+                  <button type="button" data-add-to-cart>Add</button>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <section class="market-aisle" id="aisle-support" aria-labelledby="support-title">
+            <div class="aisle-sign">
+              <span>Aisle 03</span>
+              <h2 id="support-title">Teacher support</h2>
+            </div>
+            <div class="shelf-row">
+              <article
+                class="shelf-product"
+                data-product
+                data-id="teacher-support-guide"
+                data-title="Teacher Support Guide"
+                data-category="Teacher support"
+                data-format="Print"
+                data-price="900"
+              >
+                <div class="book-spine spine-paper">
+                  <span>Teacher</span>
+                  <strong>Support Guide</strong>
+                </div>
+                <h3>Teacher Support Guide</h3>
+                <p>Lesson structure, assessment prompts, and teaching notes.</p>
+                <div class="shelf-buy">
+                  <strong>KSh 900</strong>
+                  <button type="button" data-add-to-cart>Add</button>
+                </div>
+              </article>
+
+              <article
+                class="shelf-product"
+                data-product
+                data-id="school-order-pack"
+                data-title="School Order Pack"
+                data-category="Teacher support"
+                data-format="Print"
+                data-price="3200"
+              >
+                <div class="book-spine spine-maroon">
+                  <span>School</span>
+                  <strong>Order Pack</strong>
+                </div>
+                <h3>School Order Pack</h3>
+                <p>A bulk enquiry starter pack for departments and school buyers.</p>
+                <div class="shelf-buy">
+                  <strong>KSh 3,200</strong>
+                  <button type="button" data-add-to-cart>Add</button>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <section class="market-aisle" id="aisle-digital" aria-labelledby="digital-title">
+            <div class="aisle-sign">
+              <span>Aisle 04</span>
+              <h2 id="digital-title">Digital</h2>
+            </div>
+            <div class="shelf-row">
+              <article
+                class="shelf-product"
+                data-product
+                data-id="mtp-ebook-bundle"
+                data-title="MTP eBook Bundle"
+                data-category="Digital"
+                data-format="Digital"
+                data-price="1200"
+              >
+                <div class="book-spine spine-digital">
+                  <span>Digital</span>
+                  <strong>eBook Bundle</strong>
+                </div>
+                <h3>MTP eBook Bundle</h3>
+                <p>Digital learning titles packaged for quick access and revision.</p>
+                <div class="shelf-buy">
+                  <strong>KSh 1,200</strong>
+                  <button type="button" data-add-to-cart>Add</button>
+                </div>
+              </article>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <img src="mtplogo.png" alt="Mountain Top Educational Publishers">
+      <span>2026 Mountain Top Educational Publishers</span>
+    </footer>
+
+    <div class="cart-backdrop" data-cart-backdrop hidden></div>
+    <aside class="cart-drawer" data-cart-drawer aria-labelledby="cart-title" aria-hidden="true" inert>
+      <div class="cart-header">
+        <div>
+          <p class="eyebrow">Checkout</p>
+          <h2 id="cart-title">Your cart</h2>
+        </div>
+        <button class="cart-close" type="button" data-cart-close aria-label="Close cart">Close</button>
+      </div>
+      <div class="cart-items" data-cart-items>
+        <p class="cart-empty">Your cart is empty.</p>
+      </div>
+      <div class="cart-summary">
+        <div>
+          <span>Subtotal</span>
+          <strong data-cart-subtotal>KSh 0</strong>
+        </div>
+        <p>Delivery and payment are confirmed by the MTP team after enquiry.</p>
+        <form class="checkout-form" data-checkout-form>
+          <label>
+            Name
+            <input type="text" name="name" autocomplete="name" placeholder="Your name" required>
+          </label>
+          <label>
+            Phone or email
+            <input type="text" name="contact" autocomplete="email" placeholder="How MTP should reach you" required>
+          </label>
+          <label>
+            Delivery area
+            <input type="text" name="area" autocomplete="address-level2" placeholder="Town, school, or region">
+          </label>
+          <button type="submit">Prepare order enquiry</button>
+        </form>
+        <a class="checkout-link" data-checkout-link href="https://www.mountainpublishers.com/contacts/">Send to MTP</a>
+      </div>
+    </aside>
+
+    <script src="script.js"></script>
+    <script type="module" src="virtual-market.js"></script>
+  </body>
+</html>

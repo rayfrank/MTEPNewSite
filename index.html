@@ -11,26 +11,29 @@
     <link rel="preload" href="mtplogo.png" as="image">
     <link rel="stylesheet" href="styles.css">
   </head>
-  <body>
+  <body class="page-home">
     <div class="grain" aria-hidden="true"></div>
     <div class="cursor-glow" aria-hidden="true"></div>
 
     <header class="site-header">
-      <a class="brand" href="#top" aria-label="Mountain Top Educational Publishers home">
+      <a class="brand" href="index.html" aria-label="Mountain Top Educational Publishers home">
         <img src="mtplogo.png" alt="">
         <span>Mountain Top Educational Publishers</span>
       </a>
       <nav aria-label="Primary navigation">
-        <a href="#catalogue">Catalogue</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
+        <a href="catalogue.html">Catalogue</a>
+        <a href="shop.html">Shop</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
       </nav>
-      <a class="header-cta" href="#contact">Enquire</a>
+      <div class="header-actions">
+        <button class="cart-toggle" type="button" data-cart-open aria-label="Open shopping cart">
+          Cart
+          <span data-cart-count>0</span>
+        </button>
+        <a class="header-cta" href="contact.html">Enquire</a>
+      </div>
     </header>
-
-    <aside class="scroll-meter" aria-hidden="true">
-      <span></span>
-    </aside>
 
     <div class="world-stage" aria-hidden="true">
       <div class="dimension-planes">
@@ -47,7 +50,6 @@
           <span></span>
           <span></span>
         </div>
-
         <div class="book-tower">
           <article class="volume volume-red">
             <small>Approved CBC Titles</small>
@@ -66,170 +68,131 @@
             <strong>Guides</strong>
           </article>
         </div>
-
-        <div class="inspection-rings">
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
       </div>
-
-      <div class="hero-logo-3d">
+      <div class="hero-logo-3d home-logo">
         <img src="mtplogo.png" alt="Mountain Top Educational Publishers">
         <span></span>
         <span></span>
       </div>
 
-      <div class="scene-labels">
-        <p data-scene-label="0">Mission</p>
-        <p data-scene-label="1">Manuscript</p>
-        <p data-scene-label="2">Print</p>
-        <p data-scene-label="3">Digital</p>
-        <p data-scene-label="4">Classroom</p>
+      <div class="scene-labels home-scene-labels">
+        <p data-scene-label="0">Logo</p>
+        <p data-scene-label="1">Catalogue</p>
+        <p data-scene-label="2">Shop</p>
+        <p data-scene-label="3">Schools</p>
+        <p data-scene-label="4">Contact</p>
       </div>
     </div>
 
-    <main id="top">
-      <section class="scroll-scene hero-scene" data-scene="0" aria-labelledby="hero-title">
-        <h1 class="sr-only" id="hero-title">Mountain Top Educational Publishers</h1>
+    <main>
+      <section class="page-hero compact-hero logo-only-hero" data-scene="0" aria-labelledby="home-title">
+        <h1 class="sr-only" id="home-title">Mountain Top Educational Publishers</h1>
       </section>
 
-      <section class="scroll-scene" id="manuscript" data-scene="1" aria-labelledby="manuscript-title">
-        <div class="chapter chapter-left">
+      <section class="home-scroll-scene home-scroll-left" data-scene="1" aria-labelledby="home-catalogue-title">
+        <div class="home-scroll-copy">
           <p class="chapter-count">01 / 04</p>
-          <p class="eyebrow">Manuscript</p>
-          <h2 id="manuscript-title">Ideas are shaped into classroom-ready lessons.</h2>
-          <p>
-            Clear concepts, curriculum alignment, and teacher-friendly structure give every title a
-            practical job before it reaches print.
-          </p>
+          <p class="eyebrow">Catalogue</p>
+          <h2 id="home-catalogue-title">Move through the learning stack.</h2>
+          <p>Course books, readers, and guides arranged for fast school and parent decisions.</p>
+          <a href="catalogue.html">Open catalogue</a>
+        </div>
+        <div class="home-orbit" aria-hidden="true">
+          <span>English</span>
+          <span>Readers</span>
+          <span>Guides</span>
         </div>
       </section>
 
-      <section class="scroll-scene" data-scene="2" aria-labelledby="print-title">
-        <div class="chapter chapter-right">
+      <section class="home-scroll-scene home-scroll-right" data-scene="2" aria-labelledby="home-shop-title">
+        <div class="home-scroll-copy">
           <p class="chapter-count">02 / 04</p>
-          <p class="eyebrow">Print catalogue</p>
-          <h2 id="print-title">Course books, readers, and support guides move as one system.</h2>
-          <p>
-            Pre-primary, primary, secondary, and general reading materials sit inside a catalogue
-            made for schools that need reliable learning resources.
-          </p>
+          <p class="eyebrow">Bookmarket</p>
+          <h2 id="home-shop-title">Pick books from supermarket-style aisles.</h2>
+          <p>Browse shelves by department, add titles to the cart, and prepare an order enquiry.</p>
+          <a href="shop.html">Enter shop</a>
+        </div>
+        <div class="home-shelf-preview" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
         </div>
       </section>
 
-      <section class="scroll-scene" data-scene="3" aria-labelledby="digital-title">
-        <div class="chapter chapter-left">
+      <section class="home-scroll-scene home-scroll-left" data-scene="3" aria-labelledby="home-school-title">
+        <div class="home-scroll-copy">
           <p class="chapter-count">03 / 04</p>
-          <p class="eyebrow">Digital shelf</p>
-          <h2 id="digital-title">The bookstore turns discovery into a faster path to learning.</h2>
-          <p>
-            MTP's online experience can guide parents, teachers, and school buyers through
-            categories, formats, and recommended learning paths.
-          </p>
+          <p class="eyebrow">School orders</p>
+          <h2 id="home-school-title">From single learners to full classrooms.</h2>
+          <p>Bulk enquiries, teacher support materials, and digital bundles stay in one cart flow.</p>
+          <a href="about.html">About MTP</a>
+        </div>
+        <div class="home-route-map" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
         </div>
       </section>
 
-      <section class="scroll-scene" data-scene="4" aria-labelledby="classroom-title">
-        <div class="chapter chapter-right">
+      <section class="home-scroll-scene home-scroll-right" data-scene="4" aria-labelledby="home-contact-title">
+        <div class="home-scroll-copy">
           <p class="chapter-count">04 / 04</p>
-          <p class="eyebrow">Classroom impact</p>
-          <h2 id="classroom-title">The final destination is confidence in the learner.</h2>
-          <p>
-            From Kenya to Rwanda, South Sudan, Zambia, Tanzania, and Uganda, the mission stays
-            simple: spread the power of knowledge.
-          </p>
+          <p class="eyebrow">Enquiries</p>
+          <h2 id="home-contact-title">Send the order to the MTP team.</h2>
+          <p>Confirm delivery, payment, school quantities, and recommended learning materials directly.</p>
+          <a href="contact.html">Contact MTP</a>
         </div>
-      </section>
-
-      <section class="content-band" id="catalogue" aria-labelledby="catalogue-title">
-        <div class="band-heading">
-          <p class="eyebrow">Selected catalogue</p>
-          <h2 id="catalogue-title">Browse the learning stack.</h2>
-        </div>
-
-        <div class="catalogue-shell" data-carousel>
-          <button class="nav-button prev" type="button" aria-label="Previous title">Prev</button>
-          <div class="catalogue-track">
-            <article class="catalogue-card is-active">
-              <p>01 / CBC Learning</p>
-              <h3>English Literacy Activities</h3>
-              <span>Foundational titles for confident reading and classroom participation.</span>
-            </article>
-            <article class="catalogue-card">
-              <p>02 / Learner Development</p>
-              <h3>Environmental Activities</h3>
-              <span>Practical exploration for observation, discovery, and care.</span>
-            </article>
-            <article class="catalogue-card">
-              <p>03 / Digital Access</p>
-              <h3>MTP Online Bookstore</h3>
-              <span>A direct route to course books, story books, and support materials.</span>
-            </article>
-          </div>
-          <button class="nav-button next" type="button" aria-label="Next title">Next</button>
-        </div>
-      </section>
-
-      <section class="content-band about-band" id="about" aria-labelledby="about-title">
-        <div class="band-heading">
-          <p class="eyebrow">About MTP</p>
-          <h2 id="about-title">A publishing house built around a solid base.</h2>
-        </div>
-        <div class="text-columns">
-          <p>
-            Mountain Top Educational Publishers specializes in educational books in both print and
-            digital formats. Its catalogue supports pre-primary, primary, secondary, and general
-            reading needs.
-          </p>
-          <p>
-            The company has published successfully across East Africa and continues to support
-            schools with curriculum-aligned, accessible, and practical learning materials.
-          </p>
-        </div>
-      </section>
-
-      <section class="metric-band" aria-label="MTP reach">
-        <div>
-          <strong>6+</strong>
-          <span>Countries reached</span>
-        </div>
-        <div>
-          <strong>CBC</strong>
-          <span>Curriculum aligned</span>
-        </div>
-        <div>
-          <strong>Print + Digital</strong>
-          <span>Learning formats</span>
-        </div>
-      </section>
-
-      <section class="content-band contact-band" id="contact" aria-labelledby="contact-title">
-        <div class="band-heading">
-          <p class="eyebrow">Contact</p>
-          <h2 id="contact-title">Get the right books into the right hands.</h2>
-        </div>
-        <div class="contact-links">
-          <a href="tel:+254706577069">
-            <span>Phone</span>
-            +254 706 577 069
-          </a>
-          <a href="https://www.mountainpublishers.com">
-            <span>Website</span>
-            mountainpublishers.com
-          </a>
-          <a href="https://www.mountainpublishers.com/contacts/">
-            <span>Enquiries</span>
-            Contact MTP today
-          </a>
+        <div class="home-checkout-tile" aria-hidden="true">
+          <strong>Cart</strong>
+          <span>Subtotal</span>
+          <span>Delivery area</span>
+          <span>WhatsApp enquiry</span>
         </div>
       </section>
     </main>
 
-    <footer class="site-footer">
+    <footer class="site-footer page-footer">
       <img src="mtplogo.png" alt="Mountain Top Educational Publishers">
       <span>2026 Mountain Top Educational Publishers</span>
     </footer>
+
+    <div class="cart-backdrop" data-cart-backdrop hidden></div>
+    <aside class="cart-drawer" data-cart-drawer aria-labelledby="cart-title" aria-hidden="true" inert>
+      <div class="cart-header">
+        <div>
+          <p class="eyebrow">Checkout</p>
+          <h2 id="cart-title">Your cart</h2>
+        </div>
+        <button class="cart-close" type="button" data-cart-close aria-label="Close cart">Close</button>
+      </div>
+      <div class="cart-items" data-cart-items>
+        <p class="cart-empty">Your cart is empty.</p>
+      </div>
+      <div class="cart-summary">
+        <div>
+          <span>Subtotal</span>
+          <strong data-cart-subtotal>KSh 0</strong>
+        </div>
+        <p>Delivery and payment are confirmed by the MTP team after enquiry.</p>
+        <form class="checkout-form" data-checkout-form>
+          <label>
+            Name
+            <input type="text" name="name" autocomplete="name" placeholder="Your name" required>
+          </label>
+          <label>
+            Phone or email
+            <input type="text" name="contact" autocomplete="email" placeholder="How MTP should reach you" required>
+          </label>
+          <label>
+            Delivery area
+            <input type="text" name="area" autocomplete="address-level2" placeholder="Town, school, or region">
+          </label>
+          <button type="submit">Prepare order enquiry</button>
+        </form>
+        <a class="checkout-link" data-checkout-link href="https://www.mountainpublishers.com/contacts/">Send to MTP</a>
+      </div>
+    </aside>
 
     <script src="script.js"></script>
   </body>

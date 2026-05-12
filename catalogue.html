@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Catalogue | Mountain Top Educational Publishers</title>
+    <meta
+      name="description"
+      content="Browse selected Mountain Top Educational Publishers learning materials."
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="page-simple">
+    <div class="grain" aria-hidden="true"></div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Mountain Top Educational Publishers home">
+        <img src="mtplogo.png" alt="">
+        <span>Mountain Top Educational Publishers</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="catalogue.html" aria-current="page">Catalogue</a>
+        <a href="shop.html">Shop</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="cart-toggle" type="button" data-cart-open aria-label="Open shopping cart">
+          Cart
+          <span data-cart-count>0</span>
+        </button>
+        <a class="header-cta" href="contact.html">Enquire</a>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <section class="page-panel" aria-labelledby="catalogue-title">
+        <div class="page-panel-heading">
+          <p class="eyebrow">Selected catalogue</p>
+          <h1 id="catalogue-title">Browse the learning stack.</h1>
+          <p>Course books, readers, support guides, and digital titles arranged for quick discovery.</p>
+        </div>
+
+        <div class="catalogue-shell" data-carousel>
+          <button class="nav-button prev" type="button" aria-label="Previous title">Prev</button>
+          <div class="catalogue-track">
+            <article class="catalogue-card is-active">
+              <p>01 / CBC Learning</p>
+              <h3>English Literacy Activities</h3>
+              <span>Foundational titles for confident reading and classroom participation.</span>
+            </article>
+            <article class="catalogue-card">
+              <p>02 / Learner Development</p>
+              <h3>Environmental Activities</h3>
+              <span>Practical exploration for observation, discovery, and care.</span>
+            </article>
+            <article class="catalogue-card">
+              <p>03 / Digital Access</p>
+              <h3>MTP Online Bookstore</h3>
+              <span>A direct route to course books, story books, and support materials.</span>
+            </article>
+          </div>
+          <button class="nav-button next" type="button" aria-label="Next title">Next</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <img src="mtplogo.png" alt="Mountain Top Educational Publishers">
+      <span>2026 Mountain Top Educational Publishers</span>
+    </footer>
+
+    <div class="cart-backdrop" data-cart-backdrop hidden></div>
+    <aside class="cart-drawer" data-cart-drawer aria-labelledby="cart-title" aria-hidden="true" inert>
+      <div class="cart-header">
+        <div>
+          <p class="eyebrow">Checkout</p>
+          <h2 id="cart-title">Your cart</h2>
+        </div>
+        <button class="cart-close" type="button" data-cart-close aria-label="Close cart">Close</button>
+      </div>
+      <div class="cart-items" data-cart-items>
+        <p class="cart-empty">Your cart is empty.</p>
+      </div>
+      <div class="cart-summary">
+        <div>
+          <span>Subtotal</span>
+          <strong data-cart-subtotal>KSh 0</strong>
+        </div>
+        <p>Delivery and payment are confirmed by the MTP team after enquiry.</p>
+        <form class="checkout-form" data-checkout-form>
+          <label>
+            Name
+            <input type="text" name="name" autocomplete="name" placeholder="Your name" required>
+          </label>
+          <label>
+            Phone or email
+            <input type="text" name="contact" autocomplete="email" placeholder="How MTP should reach you" required>
+          </label>
+          <label>
+            Delivery area
+            <input type="text" name="area" autocomplete="address-level2" placeholder="Town, school, or region">
+          </label>
+          <button type="submit">Prepare order enquiry</button>
+        </form>
+        <a class="checkout-link" data-checkout-link href="https://www.mountainpublishers.com/contacts/">Send to MTP</a>
+      </div>
+    </aside>
+
+    <script src="script.js"></script>
+  </body>
+</html>
